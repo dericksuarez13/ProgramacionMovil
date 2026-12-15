@@ -14,8 +14,8 @@ export default function UsersScreen() {
     return (
         <Screen>
             <ScreenHeader
-                title="Usuarios"
-                subtitle="Selecciona un usuario para ver sus tareas."
+                title="Usuarios — Práctica Derick Suarez"
+                subtitle="Selecciona un usuario para revisar sus tareas."
                 action={<ThemeToggle />}
             />
 
